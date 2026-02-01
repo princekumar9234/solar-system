@@ -33,3 +33,82 @@ canvas {
 .glow-text {
   text-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
 }
+
+/* ================= MOBILE ≤546px ================= */
+@media (max-width: 546px) {
+  body {
+    overflow: auto;
+  }
+
+  /* Top HUD compact */
+  nav {
+    padding: 1rem !important;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  nav h1 {
+    font-size: 0.9rem;
+  }
+
+  nav span {
+    font-size: 0.65rem;
+    margin-left: 0 !important;
+  }
+
+  /* Planet side panel full width like bottom sheet */
+  #planet-panel {
+    right: 0 !important;
+    left: 0;
+    top: auto;
+    bottom: 0;
+    width: 100% !important;
+    border-radius: 1.5rem 1.5rem 0 0;
+    transform: translateY(110%);
+    padding: 1.2rem;
+  }
+
+  #planet-panel.open {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  /* Stats grid tighter */
+  #planet-panel .grid {
+    gap: 0.6rem;
+  }
+
+  /* Bottom controls stack */
+  .absolute.bottom-8 {
+    bottom: 1rem !important;
+    left: 1rem !important;
+    right: 1rem !important;
+    gap: 1rem;
+  }
+
+  /* Orbit control smaller */
+  #speed-indicator {
+    width: auto;
+  }
+
+  /* Planet list scroll better */
+  #planet-list {
+    gap: 0.6rem !important;
+  }
+
+  .planet-nav-item {
+    padding: 0.4rem 0.8rem !important;
+    font-size: 0.7rem;
+  }
+
+  /* Glass panels lighter padding */
+  .glass-panel {
+    padding: 0.6rem !important;
+  }
+
+  /* Loader text */
+  #loader p {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+}
